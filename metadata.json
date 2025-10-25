@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Studio",
+  "description": "An application for generating new images from text prompts using Imagen, and editing existing images with text instructions using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
